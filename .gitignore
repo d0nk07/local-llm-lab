@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地实验产物：日志、结果、锁与标记文件
+*.log
+*.jsonl
+*.lock
+*.flag
+日志与复盘/
